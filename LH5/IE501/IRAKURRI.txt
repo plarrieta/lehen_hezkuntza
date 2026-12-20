@@ -1,0 +1,3 @@
+IKASLEEN PAKETEA — GitHub Pages-era igo daiteke.
+index.html eta PDFen karpeta elkarren ondoan mantendu. PDFa ireki eta inprimagailuaren ikonoa erabili. Koaderno osoa ere eskuragarri dago.
+V02: 34 jarduera eta 54 saio.
