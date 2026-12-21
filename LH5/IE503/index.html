@@ -14,11 +14,48 @@
 .nextup{align-items:flex-start}.nextup>div{flex:1}.nextup .secondarynext{border-left:1px solid #bed3bf;padding-left:12px}.teacher{margin-top:14px;border:1px solid #c9d8db;border-radius:10px;background:#f4f8fa;padding:14px}.teacher h3{margin:0 0 8px;font-size:17px}.teacher details{border-top:1px solid #d5e0e5;padding:10px 0}.teacher summary{cursor:pointer;font-weight:700;color:#255568}.teacher p{margin:6px 0}.teacher .meta{font-size:12px;color:#526b77}.teacher .official{color:#35535f;font-size:13px}.teacher .scope{background:#fff8df;border-radius:6px;padding:7px}.tagrow{display:flex;gap:8px;flex-wrap:wrap}.pill{display:inline-block;background:#ffffffa8;padding:4px 8px;border-radius:12px;font-size:12px}.detailgrid>article:first-child{grid-column:1/-1}.detailgrid ol li+li{margin-top:8px}.detailgrid h3{color:var(--accent)}.activity:focus-visible{outline:3px solid #e8a13a;outline-offset:1px}.completion-note{font-size:12px;color:var(--muted)}.scope-note{color:#694810;background:#fff2dc;border:1px solid #f1d59e;border-radius:8px;padding:10px;margin-bottom:12px}.table-overflow{font-size:12px;color:var(--muted);margin:0 0 8px}.phase-goal{font-size:12px}.phase .phase-count{font-weight:600}.intro .eyebrow{letter-spacing:.07em}
 @media(min-width:1200px){.shell{padding-left:20px;padding-right:20px}.matrix{gap:6px;grid-template-columns:145px repeat(var(--cols),minmax(132px,1fr));min-width:calc(145px + var(--cols)*132px + var(--cols)*6px)}}
 @media(max-width:700px){.matrix{grid-template-columns:100px repeat(var(--cols),minmax(135px,1fr));min-width:calc(100px + var(--cols)*135px + var(--cols)*7px)}.nextup .secondarynext{border-left:0;border-top:1px solid #bed3bf;padding-left:0;padding-top:8px;flex-basis:100%}.detailgrid>article:first-child{grid-column:auto}.progress{min-width:0}.tagline{font-size:12px}}
- .subject-zeh{--c:#346759;--t:#e5f1ec}.pdfpanel{margin:14px 0;padding:16px;border:1px solid #cbded2;border-radius:12px;background:#f5faf7}.pdfpanel h3{margin:0 0 7px}.pdfpanel p{margin:5px 0;color:#52675f}.pdfactions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.pdfactions a{text-decoration:none;display:inline-block}.pdfall{padding:10px 0}.pdfall a{text-decoration:none} </style></head>
+ .subject-zeh{--c:#346759;--t:#e5f1ec}.pdfpanel{margin:14px 0;padding:16px;border:1px solid #cbded2;border-radius:12px;background:#f5faf7}.pdfpanel h3{margin:0 0 7px}.pdfpanel p{margin:5px 0;color:#52675f}.pdfactions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.pdfactions a{text-decoration:none;display:inline-block}.pdfall{padding:10px 0}.pdfall a{text-decoration:none} 
+/* Pastel-paleta — irudietan oinarritutako pastel-paleta */
+:root{--ink:#35433F;--muted:#586963;--paper:#F8F3E7;--line:#DED5C5;--accent:#465F5C;--ing:#A3B99A;--mat:#AAC6D1;--pla:#E6AD80;--eus:#B7A7B6;--gaz:#DB9985}
+.subject-ing{--pastel:#A3B99A;--t:#E5EDDF;--c:#2B4327}
+.subject-pla{--pastel:#E6AD80;--t:#F8E8D8;--c:#63391F}
+.subject-mat{--pastel:#AAC6D1;--t:#E6EFF4;--c:#294958}
+.subject-eus{--pastel:#B7A7B6;--t:#EFE8F0;--c:#4B364C}
+.subject-gaz{--pastel:#DB9985;--t:#F7E5DF;--c:#532D23}
+.subject-atz{--pastel:#83B3B0;--t:#E0EFED;--c:#193D3D}
+.subject-tut{--pastel:#E7BF66;--t:#FBF1D5;--c:#654B18}
+.subject-zeh{--pastel:#DFCCAE;--t:#F2EBDF;--c:#594833}
+.header,.finish{background:#465F5C;color:#FFFDF6}
+.head .small{color:#E9EFE8}.brand b{background:#E7BF66;color:#35433F}
+.panel,.progress,.matrix .corner,.btn,.views button.active{background:#FFFDF6}
+.controlrow+.controlrow{border-color:#E9E1D2}
+.icon-school{background:#E5EDDF;border-color:#A3B99A}
+.track{background:#E4E4D7}.track span{background:#659596}
+.controls,.panel{box-shadow:0 3px 12px #465f5c0b}
+.views,.phase{background:#EFE8D9}.phase:hover{border-color:#B9AB92}
+.phase small,.phase .arrow{color:#586963}
+.cell{background:#FAF7EF;border-color:#EDE6D8}
+.cell.empty,.cell.collapsed{color:#66726A}
+.mh{background:var(--pastel);color:var(--c)}
+.mh span{opacity:1}
+.activity{background:var(--t);border-color:color-mix(in srgb,var(--pastel) 78%,#FFFDF6);border-left-color:var(--pastel)}
+.activity strong{color:var(--ink)}.activity .code{color:var(--c)}
+.subchoice.active{background:var(--t);border-color:var(--pastel);color:var(--c)}
+.subchoice:not(.active){background:#FFFDF6}
+.nextup{background:#E5EDDF;border-color:#A3B99A}.nextup .label,.nextup small{color:#354F30}
+.btn:hover{background:#F2EBDF}.primary:hover{background:#354B48}
+.activity.isdone{opacity:1;background:#E5EDDF;border-left-color:#65956D}
+.activity.isnext{outline-color:#AE7E29}.activity .nxt{background:#F2DC9D;color:#654B18}
+button:focus-visible,input:focus-visible,.activity:focus-visible{outline-color:#AE7E29}
+.teacher,.pdfpanel{background:#F1F4EB;border-color:#B9C9B2}
+.teacher details{border-color:#D7E1D1}.teacher summary,.teacher .official,.teacher .meta,.pdfpanel p{color:#465F5C}
+.banner{background:var(--t);color:var(--c)}
+.scope-note,.teacher .scope{background:#FBF1D5}
+</style></head>
 <body><header class="header"><div class="head"><div class="brand"><b aria-hidden="true">✦</b>GURE INGURUNEA</div><span class="small">LH5 · 1. hiruhilekoa · IE503</span></div></header>
 <main class="shell"><div class="intro"><div class="introtext"><div class="icon-school" aria-hidden="true">🏘️</div><div><div class="eyebrow">IE503 · LH5 · 4 ASTE ORIENTAGARRI</div><h1>Auzo bat, mila istorio</h1><p>Nola lagunduko diogu auzoa ezagutzen ez duen pertsona bati bertako zerbitzuak erabiltzen?</p><div class="tagline">38 jarduera · 72 saio · Azken ekoizpena: Auzoko gida</div></div></div><div class="progress"><div class="progtext"><span>Nire aurrerapena</span><span id="progressText">0 / 38</span></div><div class="track" role="progressbar" aria-label="Jardueren aurrerapena" aria-valuemin="0" aria-valuemax="38" aria-valuenow="0"><span id="progressBar" style="width:0%"></span></div><div id="sessionText" class="small" style="margin-top:6px"></div></div></div>
 <section id="home"></section><section id="detail" hidden></section>
-<div class="footer"><span>PROBA01 · Faseen eta jardueren antolaketa; PDFak prestatu gabe · Aurrerapena gailu eta arakatzaile honetan soilik gordetzen da, ahal denean.</span><button class="textbtn" id="reset">Aurrerapena ezabatu</button></div></main>
+<div class="footer"><span>PROBA02 · Pastel-paleta · Faseen eta jardueren antolaketa; PDFak prestatu gabe · Aurrerapena gailu eta arakatzaile honetan soilik gordetzen da, ahal denean.</span><button class="textbtn" id="reset">Aurrerapena ezabatu</button></div></main>
 <script>
 const subjects={ing:{name:'Ingurunea'},pla:{name:'Plastika'},mat:{name:'Matematika'},eus:{name:'Euskara'},gaz:{name:'Gaztelania'},atz:{name:'Atzerriko hizkuntza'},tut:{name:'Tutoretza'},zeh:{name:'Zeharkakoak'}};
 const phases=['Abiapuntua','Garapena','Ekoizpena'];
